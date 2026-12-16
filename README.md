@@ -21,14 +21,6 @@ Kotlin · Android Views · Play Billing · Unity Ads · Firebase Analytics · D-
 
 ---
 
-## Get the App
-
-<p>
-  <a href="https://play.google.com/store/apps/details?id=com.futurewatch.truthorlietv&hl=en"><img alt="Get it on Google Play" src="https://img.shields.io/badge/Google%20Play-Get%20the%20app-414141?style=for-the-badge&logo=googleplay&logoColor=white" /></a>
-</p>
-
-The Play listing is titled "Truth or Lie TV: Party Game". The app declares the Leanback feature as required and does not require a touchscreen.
-
 ## Product at a Glance
 
 | | |
@@ -45,7 +37,7 @@ The Play listing is titled "Truth or Lie TV: Party Game". The app declares the L
 | **Telemetry** | Firebase Analytics behind a sanitising wrapper |
 | **Code size** | About 6,600 lines of Kotlin in 34 files, 14 screens, 14 layouts |
 | **Tests** | 55 JVM unit tests in 4 files (all in the analytics layer) |
-| **Release** | Version 1.11 at the time of review. Minify and resource shrinking on for release builds |
+| **Version** | Version 1.11 at the time of review. Minify and resource shrinking on for release builds |
 
 ## Product Artwork
 

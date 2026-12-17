@@ -12,6 +12,7 @@ Kotlin · Android Views · Play Billing · Unity Ads · Firebase Analytics · D-
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
 ![Android TV](https://img.shields.io/badge/Android%20TV-D9822B?logo=androidtv&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
+![For sale](https://img.shields.io/badge/Product-For%20sale-7C4DFF)
 
 <img src="assets/artwork/tv-launcher-banner.webp" width="760" alt="Truth or Lie TV launcher banner artwork"/>
 
@@ -20,6 +21,18 @@ Kotlin · Android Views · Play Billing · Unity Ads · Firebase Analytics · D-
 </div>
 
 ---
+
+## Availability
+
+**Truth or Lie TV is not publicly released yet.** An Apple TV listing is coming soon; no store link is published at the time of this write-up.
+
+<!-- fw-sale:start -->
+## Reach & Availability
+
+| | |
+|---|---|
+| **Product sale** | This is a Future Watch product and it is **available to buy or license** for your own business. [Ask about buying Truth or Lie TV](https://futurewatch.co/contact?type=product&ref=truth-or-lie-tv) or email [hassanalialvi1117@gmail.com](mailto:hassanalialvi1117@gmail.com). |
+<!-- fw-sale:end -->
 
 ## Product at a Glance
 
